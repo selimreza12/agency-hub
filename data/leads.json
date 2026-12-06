@@ -4792,5 +4792,26 @@
     "pitch_subject": "quick question regarding synq-examples backlog",
     "pitch_body": "Hey Kelvin Del Monte, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
     "followup_body": "Hey Kelvin Del Monte, just bumping this regarding backlog dev."
+  },
+  {
+    "id": 1796523557539,
+    "company": "velora",
+    "website": "https://github.com/Paulos-ui/velora",
+    "category": "Solana/Next.js Open Builder",
+    "founder": "Paul",
+    "role": "Lead Developer / Founder",
+    "contact": "tunmisejayeoba@gmail.com",
+    "contact_type": "Email",
+    "email": "tunmisejayeoba@gmail.com",
+    "stack": "Solana, Next.js, TypeScript",
+    "headcount": "<10 devs",
+    "hq": "Remote",
+    "notes": "Trade what happens next on Solana: Velora's own prediction markets, Jupiter perps and price floors, signed from your own wallet. Meet Vee, a guide that never signs.",
+    "verification_score": 85,
+    "fact_checked_at": "2026-12-06",
+    "status": "VERIFIED",
+    "pitch_subject": "quick question regarding velora backlog",
+    "pitch_body": "Hey Paul, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
+    "followup_body": "Hey Paul, just bumping this regarding backlog dev."
   }
 ]
