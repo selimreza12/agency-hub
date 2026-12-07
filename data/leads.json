@@ -4813,5 +4813,26 @@
     "pitch_subject": "quick question regarding velora backlog",
     "pitch_body": "Hey Paul, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
     "followup_body": "Hey Paul, just bumping this regarding backlog dev."
+  },
+  {
+    "id": 1796609956876,
+    "company": "ridge",
+    "website": "https://github.com/Timidan/ridge",
+    "category": "Solana/Next.js Open Builder",
+    "founder": "Timidan",
+    "role": "Lead Developer / Founder",
+    "contact": "akinnusotutemitayodaniel@gmail.com",
+    "contact_type": "Email",
+    "email": "akinnusotutemitayodaniel@gmail.com",
+    "stack": "Solana, Next.js, TypeScript",
+    "headcount": "<10 devs",
+    "hq": "Remote",
+    "notes": "A football giveaway that pays only if your team wins. The prize is locked on Solana before kickoff, and World pays the winners.",
+    "verification_score": 85,
+    "fact_checked_at": "2026-12-07",
+    "status": "VERIFIED",
+    "pitch_subject": "quick question regarding ridge backlog",
+    "pitch_body": "Hey Timidan, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
+    "followup_body": "Hey Timidan, just bumping this regarding backlog dev."
   }
 ]
