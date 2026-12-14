@@ -5233,5 +5233,26 @@
     "pitch_subject": "quick question regarding coinblind backlog",
     "pitch_body": "Hey dotmantissa, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
     "followup_body": "Hey dotmantissa, just bumping this regarding backlog dev."
+  },
+  {
+    "id": 1797214756529,
+    "company": "solana-launch-survival",
+    "website": "https://github.com/alebeta06/solana-launch-survival",
+    "category": "Solana/Next.js Open Builder",
+    "founder": "alebeta06",
+    "role": "Lead Developer / Founder",
+    "contact": "alebeta0000@gmail.com",
+    "contact_type": "Email",
+    "email": "alebeta0000@gmail.com",
+    "stack": "Solana, Next.js, TypeScript",
+    "headcount": "<10 devs",
+    "hq": "Remote",
+    "notes": "Survival study of tokens from 6 Solana launchpads, built on CoinGecko API data: Kaplan-Meier with censoring, per-signal tests with Bonferroni, an on-chain Token-2022 census, and why \"% alive by reserve\" gives the wrong answer.",
+    "verification_score": 85,
+    "fact_checked_at": "2026-12-14",
+    "status": "VERIFIED",
+    "pitch_subject": "quick question regarding solana-launch-survival backlog",
+    "pitch_body": "Hey alebeta06, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
+    "followup_body": "Hey alebeta06, just bumping this regarding backlog dev."
   }
 ]
