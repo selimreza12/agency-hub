@@ -5527,5 +5527,26 @@
     "pitch_subject": "quick question regarding driftoor backlog",
     "pitch_body": "Hey Dann Wee, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
     "followup_body": "Hey Dann Wee, just bumping this regarding backlog dev."
+  },
+  {
+    "id": 1797819558281,
+    "company": "lastro-mvp",
+    "website": "https://github.com/JpFernandes77/lastro-mvp",
+    "category": "Solana/Next.js Open Builder",
+    "founder": "JpFernandes77",
+    "role": "Lead Developer / Founder",
+    "contact": "joaopedrofernandes276@gmail.com",
+    "contact_type": "Email",
+    "email": "joaopedrofernandes276@gmail.com",
+    "stack": "Solana, Next.js, TypeScript",
+    "headcount": "<10 devs",
+    "hq": "Remote",
+    "notes": "LASTRO: AI-assisted capability verification with attestations on Solana. Next.js frontend built at the Colosseum hackathon.",
+    "verification_score": 85,
+    "fact_checked_at": "2026-12-21",
+    "status": "VERIFIED",
+    "pitch_subject": "quick question regarding lastro-mvp backlog",
+    "pitch_body": "Hey JpFernandes77, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
+    "followup_body": "Hey JpFernandes77, just bumping this regarding backlog dev."
   }
 ]
