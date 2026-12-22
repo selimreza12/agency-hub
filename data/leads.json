@@ -5548,5 +5548,26 @@
     "pitch_subject": "quick question regarding lastro-mvp backlog",
     "pitch_body": "Hey JpFernandes77, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
     "followup_body": "Hey JpFernandes77, just bumping this regarding backlog dev."
+  },
+  {
+    "id": 1797905958012,
+    "company": "longtokit",
+    "website": "https://github.com/longtokit/longtokit",
+    "category": "Solana/Next.js Open Builder",
+    "founder": "LongToKit",
+    "role": "Lead Developer / Founder",
+    "contact": "longtokit@gmail.com",
+    "contact_type": "Email",
+    "email": "longtokit@gmail.com",
+    "stack": "Solana, Next.js, TypeScript",
+    "headcount": "<10 devs",
+    "hq": "Remote",
+    "notes": "Pre-trade safety for AI agents on Solana: SAFE / CAUTION / BLOCK before a trade, built on CoinGecko onchain data. MCP, SDK, x402.",
+    "verification_score": 85,
+    "fact_checked_at": "2026-12-22",
+    "status": "VERIFIED",
+    "pitch_subject": "quick question regarding longtokit backlog",
+    "pitch_body": "Hey LongToKit, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
+    "followup_body": "Hey LongToKit, just bumping this regarding backlog dev."
   }
 ]
