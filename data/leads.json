@@ -5863,5 +5863,26 @@
     "pitch_subject": "quick question regarding Solgizz backlog",
     "pitch_body": "Hey Muhammad Ali, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
     "followup_body": "Hey Muhammad Ali, just bumping this regarding backlog dev."
+  },
+  {
+    "id": 1798856357229,
+    "company": "0xPay",
+    "website": "https://github.com/shuriken0x/0xPay",
+    "category": "Solana/Next.js Open Builder",
+    "founder": "shuriken0x",
+    "role": "Lead Developer / Founder",
+    "contact": "danil.bayer.rus@gmail.com",
+    "contact_type": "Email",
+    "email": "danil.bayer.rus@gmail.com",
+    "stack": "Solana, Next.js, TypeScript",
+    "headcount": "<10 devs",
+    "hq": "Remote",
+    "notes": "Self-hosted, non-custodial multi-chain crypto payment gateway with an append-only Double-Entry Ledger across 7 blockchain families (15 networks).",
+    "verification_score": 85,
+    "fact_checked_at": "2027-01-02",
+    "status": "VERIFIED",
+    "pitch_subject": "quick question regarding 0xPay backlog",
+    "pitch_body": "Hey shuriken0x, saw you shipping on Solana, Next.js, TypeScript. Happy to clear backlog tickets in 48h. Proof: https://solana-ai-copilot-66ks.vercel.app/",
+    "followup_body": "Hey shuriken0x, just bumping this regarding backlog dev."
   }
 ]
